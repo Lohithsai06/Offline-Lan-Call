@@ -1,0 +1,56 @@
+name: lan_call_app
+description: An offline LAN-based audio and video calling application using WebRTC
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # WebRTC for peer-to-peer audio/video calls
+  flutter_webrtc: ^1.2.0
+
+  # Socket.IO client for signaling
+  socket_io_client: ^2.0.3+1
+
+  # UI Components
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^2.0.0
+  
+  # Package to generate launcher icons from logo.png
+  flutter_launcher_icons: ^0.13.1
+
+# Launcher icon configuration using assets/logo.png
+flutter_launcher_icons:
+  android: true                          # Generate Android launcher icons
+  ios: true                             # Generate iOS launcher icons (optional)
+  image_path: "assets/logo.png"         # Path to your custom logo
+  min_sdk_android: 21                   # Minimum Android SDK
+  adaptive_icon_background: "#FFFFFF"   # Background color for adaptive icons
+  adaptive_icon_foreground: "assets/logo.png"  # Foreground image for adaptive icons
+  remove_alpha_ios: true               # Remove alpha channel for iOS
+
+flutter:
+  uses-material-design: true
+  
+  # Include assets folder for logo.png
+  assets:
+    - assets/
+
+  # Add custom fonts if needed
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: fonts/Poppins-Regular.ttf
+  #       - asset: fonts/Poppins-Bold.ttf
+  #         weight: 700
